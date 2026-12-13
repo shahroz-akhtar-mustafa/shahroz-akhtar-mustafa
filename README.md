@@ -1,19 +1,46 @@
 # Shahroz Akhtar Mustafa
-**Senior Full-Stack Engineer & Software Architect — Samcoder (Samcoder Studio), Faqirwali, Punjab, Pakistan**
-I build custom websites, custom software, and iPhone & Android apps, along with SEO services and bug fixing — serving clients in Pakistan, across Asia, and worldwide. 6+ years' experience, 250+ projects.
+
+**Senior Full-Stack Engineer & Software Architect | Founder of Samcoder**
+
+Faqirwali, Punjab, Pakistan
+
+I am Shahroz Akhtar Mustafa, founder of [Samcoder](https://samcoder.org). Through Samcoder, I provide website development, Android app development, iOS app development, custom software development, SEO and bug fixing.
+
+## Services
+
+- Website development
+- Android app development
+- iOS app development
+- Custom software development
+- SEO
+- Bug fixing
+
+## Product
+
+### RetailioX POS
+
+RetailioX POS is 100% offline POS software.
+
+Learn more: https://samcoder.org/product/retailiox-pos-100-offline-pro
+
+## Tech skills
+
+- **Web:** Laravel, PHP, Node.js, Next.js, Vue.js
+- **Custom software:** Go, Python, C# .NET, Rust
+- **Mobile:** Flutter, React Native, Swift, Kotlin
+
+## Education
+
+Software Engineering (ADSE), Aptech Computer Education, 2016–2019
+
+## Contact
+
 - Website: https://samcoder.org
 - LinkedIn: https://www.linkedin.com/in/shahroz-akhtar-mustafa
+- Medium: https://medium.com/@shahrozmustafa22
 - Business email: support@samcoder.org
 - WhatsApp: +92 346 5795114
-- YouTube: https://www.youtube.com/@Samcoder-114
-## What I do
-- Custom Website Development — Laravel, PHP, Node.js, Next.js, Vue.js
-- Custom Software Development — Go, Python, C# .NET, Rust
-- iPhone & Android App Development — Flutter, React Native, Swift, Kotlin
-- SEO Services — on-page SEO, technical SEO, ranking for Pakistani and Asian businesses
-- Website, Software & Mobile App Bug Fixing
-- RetailioX POS — 100% offline point-of-sale software for shops of every type
-## RetailioX POS
-My own product: a 100% offline POS and business management system with FIFO and Average Cost profit calculation. Live at https://samcoder.org/product/retailiox-pos-100-offline-pro
+
 ---
-*Founder, Samcoder — Faqirwali, Punjab, Pakistan*
+
+*Shahroz Akhtar Mustafa — Founder, Samcoder — Faqirwali, Punjab, Pakistan*
